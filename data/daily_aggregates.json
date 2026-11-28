@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T23:12:29.196194+00:00",
+  "generated_at": "2026-11-28T22:00:43.870861+00:00",
   "years": {
     "2018": {
       "Run": {
@@ -7428,6 +7428,17 @@
           "distance": 12768.3,
           "elevation_gain": 143.0,
           "moving_time": 4727.0
+        },
+        "2026-11-28": {
+          "activity_ids": [
+            "21151698093",
+            "21151699925",
+            "21151699932"
+          ],
+          "count": 3,
+          "distance": 10637.5,
+          "elevation_gain": 53.0,
+          "moving_time": 3788.0
         }
       },
       "TrailRun": {
