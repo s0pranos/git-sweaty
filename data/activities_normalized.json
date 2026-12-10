@@ -11568,5 +11568,18 @@
     "start_date_local": "2026-12-07T14:28:03Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-09",
+    "distance": 10750.0,
+    "elevation_gain": 0.0,
+    "id": "21287119609",
+    "moving_time": 3547.0,
+    "name": "\u00d6\u011fleden Sonra Ko\u015fu",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-09T14:44:17Z",
+    "type": "Run",
+    "year": 2026
   }
 ]
