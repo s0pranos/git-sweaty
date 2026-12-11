@@ -6236,6 +6236,13 @@
       "subtype": "Run",
       "type": "Run",
       "year": 2026
+    },
+    {
+      "date": "2026-12-10",
+      "hour": 14,
+      "subtype": "Run",
+      "type": "Run",
+      "year": 2026
     }
   ],
   "aggregates": {
@@ -13722,6 +13729,15 @@
           "distance": 10750.0,
           "elevation_gain": 0.0,
           "moving_time": 3547.0
+        },
+        "2026-12-10": {
+          "activity_ids": [
+            "21298331075"
+          ],
+          "count": 1,
+          "distance": 10223.1,
+          "elevation_gain": 115.0,
+          "moving_time": 3590.0
         }
       },
       "TrailRun": {
@@ -14027,7 +14043,7 @@
       }
     }
   },
-  "generated_at": "2026-12-10T05:27:11.939622+00:00",
+  "generated_at": "2026-12-11T07:26:42.753981+00:00",
   "other_bucket": "OtherSports",
   "profile_url": "https://www.strava.com/athletes/34528404",
   "repo": "s0pranos/git-sweaty",
