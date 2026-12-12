@@ -11557,6 +11557,19 @@
     "year": 2026
   },
   {
+    "date": "2026-12-06",
+    "distance": 8158.8,
+    "elevation_gain": 53.0,
+    "id": "21311770141",
+    "moving_time": 8355.0,
+    "name": "\u00d6\u011fle Aras\u0131 Y\u00fcr\u00fcy\u00fc\u015f",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-06T11:19:21Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
     "date": "2026-12-07",
     "distance": 11466.8,
     "elevation_gain": 269.0,
@@ -11593,6 +11606,19 @@
     "raw_type": "Run",
     "start_date_local": "2026-12-10T14:13:51Z",
     "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-11",
+    "distance": 6739.9,
+    "elevation_gain": 80.0,
+    "id": "21311755568",
+    "moving_time": 5775.0,
+    "name": "\u00d6\u011fle Aras\u0131 Y\u00fcr\u00fcy\u00fc\u015f",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-11T11:20:53Z",
+    "type": "Walk",
     "year": 2026
   }
 ]
