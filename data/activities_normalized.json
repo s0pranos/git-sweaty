@@ -11672,5 +11672,44 @@
     "start_date_local": "2026-12-15T16:02:03Z",
     "type": "Run",
     "year": 2026
+  },
+  {
+    "date": "2026-12-16",
+    "distance": 4440.0,
+    "elevation_gain": 89.0,
+    "id": "21379428991",
+    "moving_time": 3706.0,
+    "name": "Ak\u015fam Y\u00fcr\u00fcy\u00fc\u015f",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-16T19:18:46Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 6279.4,
+    "elevation_gain": 99.0,
+    "id": "21375639242",
+    "moving_time": 2575.0,
+    "name": "Sabah Ko\u015fu",
+    "raw_activity_type": "Run",
+    "raw_type": "Run",
+    "start_date_local": "2026-12-17T09:04:32Z",
+    "type": "Run",
+    "year": 2026
+  },
+  {
+    "date": "2026-12-17",
+    "distance": 11187.6,
+    "elevation_gain": 238.0,
+    "id": "21379421912",
+    "moving_time": 9691.0,
+    "name": "\u00d6\u011fle Aras\u0131 Y\u00fcr\u00fcy\u00fc\u015f",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-17T11:12:11Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
