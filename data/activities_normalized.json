@@ -11711,5 +11711,18 @@
     "start_date_local": "2026-12-17T11:12:11Z",
     "type": "Walk",
     "year": 2026
+  },
+  {
+    "date": "2026-12-18",
+    "distance": 14557.4,
+    "elevation_gain": 148.0,
+    "id": "21390746067",
+    "moving_time": 11771.0,
+    "name": "Sabah Y\u00fcr\u00fcy\u00fc\u015f",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-18T10:29:29Z",
+    "type": "Walk",
+    "year": 2026
   }
 ]
