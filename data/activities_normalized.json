@@ -11765,6 +11765,19 @@
     "year": 2026
   },
   {
+    "date": "2026-12-22",
+    "distance": 13009.2,
+    "elevation_gain": 207.0,
+    "id": "21448399505",
+    "moving_time": 11089.0,
+    "name": "Sabah Y\u00fcr\u00fcy\u00fc\u015f",
+    "raw_activity_type": "Walk",
+    "raw_type": "Walk",
+    "start_date_local": "2026-12-22T10:43:17Z",
+    "type": "Walk",
+    "year": 2026
+  },
+  {
     "date": "2026-12-23",
     "distance": 10010.0,
     "elevation_gain": 0.0,
